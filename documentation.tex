@@ -1,0 +1,121 @@
+\documentclass[12pt]{article}
+
+% ================= Compiler =================
+% IMPORTANT: Use XeLaTeX in Overleaf
+
+% ================= Fonts ====================
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+% ================= Page Layout ===============
+\usepackage[a4paper, margin=1in]{geometry}
+
+% ================= Math ======================
+\usepackage{amsmath, amssymb}
+
+% ================= Headings ==================
+\usepackage{titlesec}
+
+\titleformat{\section}
+  {\normalfont\bfseries\fontsize{12}{14}\selectfont}
+  {\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\normalfont\bfseries\fontsize{12}{14}\selectfont}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\normalfont\bfseries\fontsize{12}{14}\selectfont}
+  {\thesubsubsection}{1em}{}
+
+% ================= Paragraph =================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% ================= Page Numbers ===============
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% ================= Hyperlinks ================
+\usepackage[hidelinks]{hyperref}
+
+% ================= Document ==================
+\begin{document}
+
+% ---------- Front Page ----------
+\begin{titlepage}
+\centering
+
+\vspace*{1.5cm}
+
+{\bfseries\Large
+Redesigning the User Interface of ISRO Lunar Rover
+\par}
+
+\vspace{1.5cm}
+
+{\bfseries\large
+Industrial Design Project–I (ID3801)\\
+Weekly Report
+\par}
+
+\vspace{2cm}
+
+{\large
+by
+\par}
+
+\vspace{0.8cm}
+
+{\bfseries\large
+Debajit Roul\\
+123ID0908
+\par}
+
+\vspace{2cm}
+
+{\large
+Under the supervision of
+\par}
+
+\vspace{0.5cm}
+
+{\bfseries\large
+Prof.\ Rohit Kumar
+\par}
+
+\vfill
+
+{\bfseries\large
+Department of Industrial Design\\
+National Institute of Technology Rourkela
+\par}
+
+\end{titlepage}
+
+% ---------- Start page numbering after title ----------
+\setcounter{page}{1}
+
+% ---------- Content ----------
+\section{Introduction}
+This weekly report documents the progress made in the Industrial Design Project–I (ID3801) focusing on the redesign of the user interface of the ISRO lunar rover. The work emphasizes usability, accessibility, and operational efficiency in extreme environments.
+
+\section{Objectives}
+The primary objectives of this project include improving astronaut–rover interaction, minimizing cognitive load during mission operations, and enhancing reliability under constrained conditions.
+
+\section{Work Completed This Week}
+Research was conducted on existing lunar rover interfaces, human–machine interaction principles, and space-grade UI constraints. Initial sketches and interaction flow concepts were developed.
+
+\section{Challenges}
+Key challenges identified include limited visual feedback in lunar conditions, glove-based interaction constraints, and latency in command execution.
+
+\section{Plan for Next Week}
+The upcoming work will focus on refining interface layouts, developing wireframes, and validating design decisions using usability heuristics.
+
+\section{Conclusion}
+The project is progressing as planned, with foundational research completed and conceptual design underway. Further iterations will aim to converge towards a robust and mission-ready interface.
+
+\end{document}
